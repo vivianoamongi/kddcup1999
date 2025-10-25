@@ -1,0 +1,16 @@
+KDD CUP 1999 INTRUSION DETECTION ANALYSIS SUMMARY
+==================================================
+
+                           Metric  Value
+       Total connections analyzed 10,000
+               Normal connections  9,964
+            Anomalous connections     36
+                     Anomaly rate   0.4%
+          Features used for rules     16
+Total association rules generated   6240
+    Anomaly detection rules found      0
+       Maximum rule lift achieved    nan
+          Average rule confidence    nan
+      Rules with confidence > 0.8      0
+
+TOP 5 RULES:
